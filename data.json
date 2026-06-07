@@ -1,0 +1,19 @@
+{
+  "data": {
+    "name": "Rajvardhan Patil",
+    "School": "WCE",
+    "year": [
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "Skills": [
+      "cpp",
+      "javascript",
+      "react",
+      "nodejs"
+      
+    ]
+  }
+}
